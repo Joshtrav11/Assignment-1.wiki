@@ -1,6 +1,6 @@
 <p>
-Card: “As a player, I want a deck, so that I can play the game”
-Conversation: The player must have their own deck of 52 cards to start the game 
+Card: “As a player, I want to start with a shuffled deck, so that I start the the game”
+Conversation: The player must have their own deck of 52 cards that have been shuffled to start the game 
 Confirmation: Be able to pop off 52 cards that are different
 </p>
 <p>
