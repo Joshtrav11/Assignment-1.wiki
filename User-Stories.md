@@ -1,11 +1,15 @@
+<p>
 Card: “As a player, I want a deck, so that I can play the game”
 Conversation: The player must have their own deck of 52 cards to start the game 
 Confirmation: Be able to pop off 52 cards that are different
-
+</p>
+<p>
 Card: “As a player, I want the deck to be shuffled, so that the game is dynamic”
 Conversation: The deck needs to be randomized in order to have a unique feel each time the user plays
 Confirmation: (Tests to know when the User Story is completed)
-
+</p>
+<p>
 Card: “As a player, I want to be able to deal cards from the deck, so that I can play the game”
 Conversation: Each column receives a unique card 
 Confirmation: All four columns receive a random card when the deal button is presssed
+</p>
